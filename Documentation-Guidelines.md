@@ -1,9 +1,1 @@
-Enter Documentation Guidelines Here!
-
-
-## HTML
-
-
-## JavaScript
-
-## CSS
+Enter Documentation Guidelines Here
