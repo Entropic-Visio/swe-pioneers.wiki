@@ -1,4 +1,3 @@
-## Introduction
 The purpose of this document is to clearly outline our company’s ethics, views, and rules, which we must all adhere to. These rules and guidelines provide a fair and respectful workplace where colleagues are treated with respect and are free to express intellectual thoughts.
 
 This will foster a positive workplace environment for our employees and workers, as well as create a high workflow and organized company.
