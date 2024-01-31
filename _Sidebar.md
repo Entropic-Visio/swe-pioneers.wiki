@@ -1,5 +1,5 @@
 # SWE-Pioneers
-[Home](Home.md)
+[Home](Home)
 [Code of Conduct](Code-of-Conduct)
 [Documentation Guidelines](Documentation-Guidelines)
 [Git Guidelines](Git-Guidelines)
