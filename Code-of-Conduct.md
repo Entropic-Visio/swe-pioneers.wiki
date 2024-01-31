@@ -1,5 +1,3 @@
-# Code of Conduct
-
 ## Introduction
 The purpose of this document is to clearly outline our company’s ethics, views, and rules, which we must all adhere to. These rules and guidelines provide a fair and respectful workplace where colleagues are treated with respect and are free to express intellectual thoughts.
 
