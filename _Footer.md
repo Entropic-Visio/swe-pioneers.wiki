@@ -1,1 +1,1 @@
-![totoroBanner](https://github.com/Entropic-Visio/SWE-Pioneers/assets/108833542/285007f5-8656-4f80-878b-5314c57c0e45)
+![catsOnAWallGif](https://github.com/Entropic-Visio/SWE-Pioneers/assets/108833542/4cc678f1-22e6-4932-ad34-c8b9cd21960b)
