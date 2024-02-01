@@ -68,3 +68,7 @@ Educational Task - They would require you to do a brief essay on a topic which i
 Severe punishment is for punishment which has affected the group on a large scale. Such as failure to communicate a major aspect of your code, failure to provide a satisfactory result in regard to a project or assignment.
 
 Reflective Essay & Supervision - They would be required to write a reflective essay on why they have failed to do the tasked work and will be supervised until satisfactory work is done.
+
+
+### Closing Statement
+We as a company always strive to improve ourselves even including this code of conduct. As an organization we're open to make changes as we see this as non-absolute but we expect all our employees to comply with the conduct and create a healthy work-environment were everyone is included, and working hard together. 
