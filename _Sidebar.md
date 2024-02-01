@@ -13,8 +13,5 @@
 - [Documentation Guidelines](Documentation-Guidelines)
 - [Getting Started](Getting-Started)
 
----
-
-### Product Documentation
 
 
