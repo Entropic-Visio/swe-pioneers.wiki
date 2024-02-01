@@ -10,3 +10,6 @@ This repository currently runs on node version 20.11.0 LTS.
       <img width=118 src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/590px-Node.js_logo.svg.png" alt="Node.JS Version 20.11.0 LTS">
    </a>
 </p>
+<p align="center">
+    Please click the image to be re-directed onto the node.js website
+</p>
