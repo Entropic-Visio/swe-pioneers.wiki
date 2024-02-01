@@ -1,6 +1,5 @@
 # Installations
 
-
 ### NodeJS
 To get started with helping to contribute in this project you must first install [node.js](https://nodejs.org/en). 
 This repository currently runs on node version 20.11.0 LTS.
@@ -15,3 +14,4 @@ This repository currently runs on node version 20.11.0 LTS.
     Please click the image to be re-directed onto the node.js website
 </p>
 
+### Docker Installation 
