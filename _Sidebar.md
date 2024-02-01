@@ -5,9 +5,10 @@
 <p align="center">
 ©Studio Ghibli (1989) - Kiki's Delivery Service - Cats on a Wall
 </p>
-
+```
 # SWE-Pioneers
-1. [Home](Home)
-2. [Code of Conduct](Code-of-Conduct)
-3. [Documentation Guidelines](Documentation-Guidelines)
-4. [Getting Started](Getting-Started)
+[Home](Home)
+[Code of Conduct](Code-of-Conduct)
+[Documentation Guidelines](Documentation-Guidelines)
+[Getting Started](Getting-Started)
+```
