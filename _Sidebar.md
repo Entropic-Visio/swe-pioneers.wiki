@@ -12,3 +12,5 @@
 - [Code of Conduct](Code-of-Conduct)
 - [Documentation Guidelines](Documentation-Guidelines)
 - [Getting Started](Getting-Started)
+
+---
