@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-©Studio Ghibli (1989) - Kiki's Delivery Service - Cats on a Wall
+Studio Ghibli© (1989) - Kiki's Delivery Service - Cats on a Wall
 </p>
 
 
