@@ -8,8 +8,7 @@ The core philosophy of our company is that each of our employees must have empow
 ### Empowerment
 One of the core philosophies of our company is that we expect each of our employees to have empowerment and accountability. Empowerment means that we allow the individual the right of initiative, allowing them to make their own decisions and voice their opinions for the good of the company. As a company we also provide the employee with resources and tools to help them achieve goals which are tasked by the company.
 
-We also expect our employees to take accountability. Meaning whatever the outcome of the task they have been set out do is solely their responsibility and must take blame weather good or bad. 
-
+We also expect our employees to take accountability. Meaning whatever the outcome of the task they have been set out to do is solely their responsibility and must take blame whether good or bad. 
 
 ### Communication and Transparency
 We expect our peers to have transparency and clear communication with the company and colleagues. We follow this conduct by holding two types of meetings. A weekly meeting and a daily meeting.
@@ -39,11 +38,10 @@ Daily meetings will last only 15 minutes.
 
 
 ## Reward and Punishments
-As a company we value our employees and we provide them the ability to take accountability this also comes with a system of reward and punishment. 
-Depending on the employees merit will determine weather they are punished or rewarded. There are different punishments and different levels of severities for the punishments. Punishments can be minor, moderate or severe depending on the offence. Upon successful sprint completion we'll organize a after-party and celebrate and bond together we will hold a plethora of events which can be discussed by the team.  
+As a company we value our employees and we provide them the ability to take accountability. This also comes with a system of reward and punishment. Depending on the employee's merit will determine whether they are punished or rewarded. There are different punishments and different levels of severities for the punishments. Punishments can be minor, moderate or severe depending on the offense. Upon successful sprint completion we'll organize an after-party and celebrate and bond together. We will hold a plethora of events which can be discussed by the team. 
 
 ### Reward System
-Upon the successful completion of each sprint, all employees will be invited to a after party on a decided day. We will celebrate and discuss about how we found the sprint and have a better understanding of our weaknesses and strengths will providing a strong bonding session. Employees can have access to various activities and in-house events such as going to café together, and buying coffee for employees or playing sports together. We believe that team bonding is a important aspect of any organization and collaborative work. 
+Upon the successful completion of each sprint, all employees will be invited to an after party on a decided day. We will celebrate and discuss how we found the sprint and have a better understanding of our weaknesses and strengths will provide a strong bonding session. Employees can have access to various activities and in-house events such as going to café together, and buying coffee for employees or playing sports together. We believe that team bonding is an important aspect of any organization and collaborative work. 
 
 ### Punishment System
 As we expect our employees to take accountability of failure to meet the required task or failure to inform others of issues and problems. Therefore in placement we have a punishment system in place to make sure that our colleagues work up to speed with others. Though a cruel methodology we must make sure that everyone pulls their own weight. We have multiple levels of punishments
