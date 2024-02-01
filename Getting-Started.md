@@ -19,7 +19,7 @@ After installation is complete, open up the command prompt and enter
 node --version
 ```
 
-The command prompt should return v20.x.x to the end user.
+The command prompt should display the version of node.js for example ```cmd  v20.11.0```
 If you get this return message that means you have successfully set up node.js, otherwise you must attempt to install node.js again.
 
 ### Docker Installation 
