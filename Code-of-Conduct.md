@@ -69,4 +69,4 @@ Reflective Essay & Supervision - They would be required to write a reflective es
 
 
 ### Closing Statement
-We as a company always strive to improve ourselves even including this code of conduct. As an organization we're open to make changes as we see this as non-absolute but we expect all our employees to comply with the conduct and create a healthy work-environment were everyone is included, and working hard together. 
+We as a company always strive to improve ourselves even including this code of conduct. As an organization we're open to make changes as we see this as non-absolute but we expect all our employees to comply with the conduct and create a healthy work-environment where everyone is included, and working hard together. 
