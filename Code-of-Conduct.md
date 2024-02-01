@@ -39,10 +39,11 @@ Daily meetings will last only 15 minutes.
 
 
 ## Reward and Punishments
-TBD
+As a company we value our employees and we provide them the ability to take accountability this also comes with a system of reward and punishment. 
+Depending on the employees merit will determine weather they are punished or rewarded. There are different punishments and different levels of severities for the punishments. Punishments can be minor, moderate or severe depending on the offence. Upon successful sprint completion we'll organize a after-party and celebrate and bond together we will hold a plethora of events which can be discussed by the team.  
 
 ### Rewards
-TBD
+Upon the successful completion of each sprint, all employees will be invited to a after party on a decided day. We will celebrate and discuss about how we found the sprint and have a better understanding of our weaknesses and strengths will providing a strong bonding session. Employees can have access to various activities and in-house events such as going to café together, and buying coffee for employees or playing sports together. We believe that team bonding is a important aspect of any organization and collaborative work. 
 
 ### Punishments
 As we expect our employees to take accountability of failure to meet the required task or failure to inform others of issues and problems. Therefore in placement we have a punishment system in place to make sure that our colleagues work up to speed with others. Though a cruel methodology we must make sure that everyone pulls their own weight. We have multiple levels of punishments
