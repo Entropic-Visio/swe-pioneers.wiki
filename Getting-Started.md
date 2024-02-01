@@ -1,1 +1,3 @@
-A Guide to Set Up Project Development Environment.
+# Installation 
+
+To get started and ready to work on this repository you must install [Node.js](https://nodejs.org/en). 
