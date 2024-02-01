@@ -13,9 +13,8 @@ This repository currently runs on node version 20.11.0 LTS.
     Please click the image to be re-directed onto the node.js website
 </p>
 
-Download Node for you current platform. For windows node will come with a executable which is very convenient and easy to use.
-After installation is complete open up the command prompt and enter
-
+Download Node for your current platform. For windows node will come with a executable which is very convenient and easy to use.
+After installation is complete, open up the command prompt and enter
 ```cmd
 node --version
 ```
