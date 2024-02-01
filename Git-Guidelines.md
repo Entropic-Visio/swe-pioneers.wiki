@@ -1,1 +1,0 @@
-Enter Guidelines for Git/GitFlow
