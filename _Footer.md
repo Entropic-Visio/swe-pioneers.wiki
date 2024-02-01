@@ -1,5 +1,5 @@
-![catsOnAWallGif](https://github.com/Entropic-Visio/SWE-Pioneers/assets/108833542/4cc678f1-22e6-4932-ad34-c8b9cd21960b)
+
 
 <p align="center">
-HELLOOO
+      <img src="https://i.pinimg.com/originals/31/fa/01/31fa01bbb94c8df00335bba99fcf2cd8.gif" alt="Studio Ghibli Cats on a Wall">
 </p>
