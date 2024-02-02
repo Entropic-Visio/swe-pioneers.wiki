@@ -11,6 +11,9 @@ Studio Ghibli© (1989) - Kiki's Delivery Service - Cats on a Wall
 - [Home](Home)
 - [Code of Conduct](Code-of-Conduct)
 - [Documentation Guidelines](Documentation-Guidelines)
+  - [JavaScript Documentation Guidelines](JavaScript-Documentation-Guidelines)
+  - [CSS Documentation Guidelines](CSS-Documentation-Guidelines)
+  - [PUG Documentation Guidelines](PUG-Documentation-Guidelines)
 - [Getting Started](Getting-Started)
 
 
