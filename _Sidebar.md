@@ -7,7 +7,7 @@ Studio Ghibli© (1989) - Kiki's Delivery Service - Cats on a Wall
 </p>
 
 
-# SWE-Pioneers
+### General
 - [Home](Home)
 - [Code of Conduct](Code-of-Conduct)
 - [Documentation Guidelines](Documentation-Guidelines)
