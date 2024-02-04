@@ -23,5 +23,10 @@ Studio Ghibli© (1989) - Kiki's Delivery Service - Cats on a Wall
   - [User Persona](User-Persona)
   - [User Scenario](User-Scenario)
   - [User Stories](User-Stories)
+- [Architecture Design Document](Architecture Design Document)
+- [Testing Documentation](Testing-Documentation)
+  - [Testing Documentation](Testing-Documentation)
+  - [Test Cases](Test-Cases)
 
 ### Process Documentation
+WIP
