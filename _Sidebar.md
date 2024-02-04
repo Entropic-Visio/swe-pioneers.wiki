@@ -28,5 +28,4 @@ Studio Ghibli© (1989) - Kiki's Delivery Service - Cats on a Wall
   - [Testing Documentation](Testing-Documentation)
   - [Test Cases](Test-Cases)
 
-### Process Documentation
-WIP
+### Source Code Documentation
