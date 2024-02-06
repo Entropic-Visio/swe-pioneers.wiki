@@ -30,3 +30,12 @@ The command prompt should display the version of node.js for example ```v20.11.0
 If you get this return message that means you have successfully set up node.js, otherwise you must attempt to install node.js again.
 
 ### Docker Installation 
+
+<p align="center">
+   <a href="https://www.docker.com/products/docker-desktop/">
+      <img width=118 src="https://assets.stickpng.com/images/62a9c7c08ff6441a2952dad3.png" alt="Node.JS Version 20.11.0 LTS">
+   </a>
+</p>
+<p align="center">
+    Please click the image to be re-directed onto the Docker website
+</p>
