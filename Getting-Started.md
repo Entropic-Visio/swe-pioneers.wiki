@@ -1,4 +1,5 @@
 # Installations
+![weathering with you](https://github.com/Entropic-Visio/SWE-Pioneers/assets/108833542/ff8e9255-c8f8-4f2d-a511-33ab2f0fdd4e)
 
 ### NodeJS
 To get started with helping to contribute in this project you must first install [node.js](https://nodejs.org/en). 
