@@ -39,3 +39,6 @@ If you get this return message that means you have successfully set up node.js, 
 <p align="center">
     Please click the image to be re-directed onto the Docker website
 </p>
+
+
+### Getting Set Up
