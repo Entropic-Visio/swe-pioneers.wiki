@@ -20,6 +20,7 @@ Download Node for your current platform.
 ```cmd
 node --version
 ```
+
 Please also run npm --version so you can check if you have the latest node package manager version
 ```cmd
 npm --version
