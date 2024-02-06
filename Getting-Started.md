@@ -42,5 +42,5 @@ If you get this return message that means you have successfully set up node.js, 
 
 
 ### Getting Set Up
-First thing first, is to clone this GitHub repository using this [link](www.google.com)
+First thing first, is to clone this GitHub repository using this [link](https://github.com/Entropic-Visio/SWE-Pioneers.git)
 
