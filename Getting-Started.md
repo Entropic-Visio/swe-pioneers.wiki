@@ -40,6 +40,8 @@ If you get this return message that means you have successfully set up node.js, 
     Please click the image to be re-directed onto the Docker website
 </p>
 
+Youtube Guide: [How to Install Docker (Youtube)](https://www.youtube.com/watch?v=XgRGI0Pw2mM&ab_channel=ProgrammingKnowledge2)
+
 
 ### Getting Set Up
 First thing first, is to clone this GitHub repository using this [link](https://github.com/Entropic-Visio/SWE-Pioneers.git)
