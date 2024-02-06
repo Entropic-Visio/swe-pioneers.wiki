@@ -20,6 +20,10 @@ Download Node for your current platform.
 ```cmd
 node --version
 ```
+Please also run npm --version so you can check if you have the latest node package manager version
+```cmd
+npm --version
+```
 
 The command prompt should display the version of node.js for example ```v20.11.0```.
 If you get this return message that means you have successfully set up node.js, otherwise you must attempt to install node.js again.
