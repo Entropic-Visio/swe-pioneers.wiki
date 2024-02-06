@@ -33,7 +33,7 @@ If you get this return message that means you have successfully set up node.js, 
 
 <p align="center">
    <a href="https://www.docker.com/products/docker-desktop/">
-      <img width=118 src="https://assets.stickpng.com/images/62a9c7c08ff6441a2952dad3.png" alt="Node.JS Version 20.11.0 LTS">
+      <img width=118 src="https://github.com/Entropic-Visio/SWE-Pioneers/assets/108833542/1c48f816-669e-4cba-b047-c71d5c4f7027" alt="Node.JS Version 20.11.0 LTS">
    </a>
 </p>
 <p align="center">
