@@ -54,4 +54,8 @@ Ensure that you create a docker account and link it to your github.
     Please click the image to be re-directed onto the Docker website
 </p>
 
+Youtube Guide: [How to Install Git](https://www.youtube.com/watch?v=4xqVv2lTo40&ab_channel=TravelsCode)
+
 We'll be using Git/GitHub Desktop for our version control. If you feel like you require a more GUI orientated approach to version control please install GitHub Desktop [here](https://desktop.github.com/).
+
+Youtube Guide: [How to Install GitHub Desktop](https://www.youtube.com/watch?v=3JdDAJ2YPeU&ab_channel=TechPedia-HowtoTech)
