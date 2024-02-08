@@ -42,6 +42,7 @@ If you get this return message that means you have successfully set up node.js, 
 
 Youtube Guide: [How to Install Docker (Youtube)](https://www.youtube.com/watch?v=XgRGI0Pw2mM&ab_channel=ProgrammingKnowledge2)
 
+Ensure that you create a docker account and link it to your github.
 
 ### Installing Git For Version Control
 <p align="center">
@@ -52,3 +53,5 @@ Youtube Guide: [How to Install Docker (Youtube)](https://www.youtube.com/watch?v
 <p align="center">
     Please click the image to be re-directed onto the Docker website
 </p>
+
+We'll be using Git/GitHub Desktop for our version control. If you feel like you require a more GUI orientated approach to version control please install GitHub Desktop [here](https://desktop.github.com/).
