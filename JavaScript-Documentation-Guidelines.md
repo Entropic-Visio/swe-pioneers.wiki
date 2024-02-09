@@ -58,6 +58,11 @@ By leveraging the insights and strategies provided in this guide, developers can
 * * Use try-catch blocks to catch and deal with exceptions. Put code that might cause errors inside try blocks and then handle those errors in catch blocks. [3] 
 
 
+```js
+const function var let
+
+```
+
 * * Also, make sure you have good error logging in place. This means using logging libraries or setting up your error logging system to keep track of and understand any errors that happen in your app. 
 
 
