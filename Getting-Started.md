@@ -60,6 +60,8 @@ We'll be using Git/GitHub Desktop for our version control. If you feel like you 
 
 Youtube Guide: [How to Install GitHub Desktop](https://www.youtube.com/watch?v=3JdDAJ2YPeU&ab_channel=TechPedia-HowtoTech)
 
+# Setting up Repository Locally
+
 After installing everything which is required, please visit the repositories code section and clone the repository.
 
 1. Visit the 'Code' section of this repository, you should be able to see a button which has the text 'Code <>'
