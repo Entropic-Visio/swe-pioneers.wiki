@@ -64,6 +64,5 @@ Youtube Guide: [How to Install GitHub Desktop](https://www.youtube.com/watch?v=3
 
 After installing everything which is required, please visit the repositories code section and clone the repository.
 
-1. Visit the 'Code' section of this repository, you should be able to see a button which has the text 'Code <>'
-2. Please select the URL section and open it.
-3. Please open up Git and Enter ```git clone https://github.com/Entropic-Visio/SWE-Pioneers.git```
+1. Open up Git on your local machine.
+3. Please open up Git and paste this: ```git clone https://github.com/Entropic-Visio/SWE-Pioneers.git```
