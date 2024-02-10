@@ -64,4 +64,4 @@ After installing everything which is required, please visit the repositories cod
 
 1. Visit the 'Code' section of this repository, you should be able to see a button which has the text 'Code <>'
 2. Please select the URL section and open it.
-3. Please open up Git and Enter ```cmd git clone https://github.com/Entropic-Visio/SWE-Pioneers.git```
+3. Please open up Git and Enter ```bash git clone https://github.com/Entropic-Visio/SWE-Pioneers.git```
