@@ -59,3 +59,9 @@ Youtube Guide: [How to Install Git](https://www.youtube.com/watch?v=4xqVv2lTo40&
 We'll be using Git/GitHub Desktop for our version control. If you feel like you require a more GUI orientated approach to version control please install GitHub Desktop [here](https://desktop.github.com/).
 
 Youtube Guide: [How to Install GitHub Desktop](https://www.youtube.com/watch?v=3JdDAJ2YPeU&ab_channel=TechPedia-HowtoTech)
+
+After installing everything which is required, please visit the repositories code section and clone the repository.
+
+1. Visit the 'Code' section of this repository, you should be able to see a button which has the text 'Code <>'
+2. Please select the URL section and open it.
+3. Please open up Git and Enter ```cmd git clone https://github.com/Entropic-Visio/SWE-Pioneers.git```
