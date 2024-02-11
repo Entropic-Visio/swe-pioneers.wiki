@@ -72,6 +72,18 @@ After installing everything which is required, please visit the repositories cod
 4. After installing the repository locally please run this command in the bash terminal ```npm install```. This command will install node.js dependencies so you can work on the modules on your local device.
 5. Please run the following command in the directory where the 'SWE-Pioneers is located' please be inside 'SWE-Pioneers' and run the command ```npm run dev``` to run the project. 
 Notice that we are using Nodemon. Nodemon functionality is to reload the code when you have made changes and saved them, this allows for a rapid development and removes a big time waste which is re-running the code.
+6. After running the program you should have an output showing
+```bash
+> swe-pioneers@1.0.0 dev
+> nodemon src/index.js
+
+[nodemon] 3.0.3
+[nodemon] to restart at any time, enter `rs`
+[nodemon] watching path(s): *.*
+[nodemon] watching extensions: js,mjs,cjs,json
+[nodemon] starting `node src/index.js`
+app listening on http://localhost:8080
+```
 
 ### Running Progams using Docker
 
