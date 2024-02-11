@@ -73,6 +73,6 @@ After installing everything which is required, please visit the repositories cod
 5. Please run the following command in the directory where the 'SWE-Pioneers is located' please be inside 'SWE-Pioneers' and run the command ```npm run dev``` to run the project. 
 Notice that we are using Nodemon. Nodemon functionality is to reload the code when you have made changes and saved them, this allows for a rapid development and removes a big time waste which is re-running the code.
 
-### Running Progams on Docker Containers
+### Running Progams using Docker
 
 
