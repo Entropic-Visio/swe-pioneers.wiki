@@ -1,6 +1,6 @@
 # Installations
 
-### NodeJS
+### NodeJS For JavaScript Libraries and Dependencies
 To get started with helping to contribute in this project you must first install [node.js](https://nodejs.org/en). 
 This repository currently runs on node version 20.11.0 LTS.
 
@@ -29,7 +29,7 @@ npm --version
 The command prompt should display the version of node.js for example ```v20.11.0```.
 If you get this return message that means you have successfully set up node.js, otherwise you must attempt to install node.js again.
 
-### Docker Installation 
+### Docker Installation For Containerization
 
 <p align="center">
    <a href="https://www.docker.com/products/docker-desktop/">
