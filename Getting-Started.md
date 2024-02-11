@@ -37,7 +37,7 @@ If you get this return message that means you have successfully set up node.js, 
    </a>
 </p>
 <p align="center">
-    Please click the image to be re-directed to the **Docker Download Page**
+    Please click the image to be re-directed to the Docker Download Page
 </p>
 
 Youtube Guide: [How to Install Docker (Youtube)](https://www.youtube.com/watch?v=XgRGI0Pw2mM&ab_channel=ProgrammingKnowledge2)
@@ -51,7 +51,7 @@ Ensure that you create a docker account and link it to your github.
    </a>
 </p>
 <p align="center">
-    Please click the image to be re-directed to the **Git Download Page**
+    Please click the image to be re-directed to the Git Download Page
 </p>
 
 Youtube Guide: [How to Install Git](https://www.youtube.com/watch?v=4xqVv2lTo40&ab_channel=TravelsCode)
