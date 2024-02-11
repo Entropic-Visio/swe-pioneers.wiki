@@ -64,6 +64,15 @@ Youtube Guide: [How to Install GitHub Desktop](https://www.youtube.com/watch?v=3
 
 After installing everything which is required, please visit the repositories code section and clone the repository.
 
+### Running Programs Locally 
+
 1. Open up Git on your local machine.
 2. Go to the directory which you desire to clone the repository on to.
 3. Enter this into git: ```git clone https://github.com/Entropic-Visio/SWE-Pioneers.git```
+4. After installing the repository locally please run this command in the bash terminal ```npm install```. This command will install node.js dependencies so you can work on the modules on your local device.
+5. Please run the following command in the directory where the 'SWE-Pioneers is located' please be inside 'SWE-Pioneers' and run the command ```npm run dev``` to run the project. 
+Notice that we are using Nodemon. Nodemon functionality is to reload the code when you have made changes and saved them, this allows for a rapid development and removes a big time waste which is re-running the code.
+
+### Running Progams on Docker Containers
+
+
