@@ -84,6 +84,7 @@ Notice that we are using Nodemon. Nodemon functionality is to reload the code wh
 [nodemon] starting `node src/index.js`
 app listening on http://localhost:8080
 ```
+Please click on ```http://localhost:8080``` to see the website which is currently being ran.
 
 ### Running Progams using Docker
 
