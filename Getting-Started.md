@@ -67,7 +67,7 @@ After installing everything which is required, please visit the repositories cod
 ### Running Programs Locally 
 
 1. Open up Git on your local machine.
-2. Go to the directory which you desire to clone the repository on to.
+2. Go to the directory which you wish to clone the repository on to.
 3. Enter this into git: ```git clone https://github.com/Entropic-Visio/SWE-Pioneers.git```
 4. After installing the repository locally please run this command in the bash terminal ```npm install```. This command will install node.js dependencies so you can work on the modules on your local device.
 5. Please run the following command in the directory where the 'SWE-Pioneers is located' please be inside 'SWE-Pioneers' and run the command ```npm run dev``` to run the project. 
