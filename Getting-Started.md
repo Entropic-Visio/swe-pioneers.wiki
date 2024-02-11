@@ -10,7 +10,7 @@ This repository currently runs on node version 20.11.0 LTS.
    </a>
 </p>
 <p align="center">
-            Please click the image to be redirected to the **Node.JS Download Page**.
+            Please click the image to be redirected to the ** Node.JS Download Page **.
 </p>
 
 Youtube Guide: [How to Install Node JS (Youtube)](https://www.youtube.com/watch?v=06X51c6WHsQ&ab_channel=ProgrammingKnowledge)
