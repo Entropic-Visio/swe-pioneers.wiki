@@ -7,4 +7,4 @@ To contribute to this wiki, please have a look at [Documentation Guidelines](Doc
 
 To enhance our work environment and uphold shared values, we encourage all contributors and employees to follow our [Code of Conduct](Code-of-Conduct). 
 
-We want to foster a healthy work environment where everyone is respected and takes accountability and action.
+We want to foster a healthy work environment where everyone is respected and takes accountability and have the right to take action where they see fit.
