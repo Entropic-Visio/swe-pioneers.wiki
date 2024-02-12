@@ -43,7 +43,7 @@ let sayHello = () => console.log('Hello');
 
 2. ### Naming Variables and Functions 
 
-* * Making appropriate variable declarations is one of the core JavaScript best practices. It is advisable to use let and const rather than var because let supports block scoping, which restricts the variables' scope to the closest enclosing block, and const guarantees that a variable will not be reassigned. Also, the standard is to use camel-case for variables and functions (like myVariableName), and Pascal case for classes (like MyClassName). [2] 
+Making appropriate variable declarations is one of the core JavaScript best practices. It is advisable to use let and const rather than var because let supports block scoping, which restricts the variables' scope to the closest enclosing block, and const guarantees that a variable will not be reassigned. Also, the standard is to use camel-case for variables and functions (like myVariableName), and Pascal case for classes (like MyClassName). [2] 
 
 ```js
 // DON'T
@@ -67,7 +67,7 @@ const isFull = cart.size > MAX_CART_SIZE
 
 3. ### Commenting the Code 
 
-* * It is super important to comment on code so everyone can understand it. Comments explain what the code is supposed to do and why it is written that way, which makes it easier for developers to work with. They also help to clarify complicated parts and act as a kind of instruction manual for now and later. Plus, comments can point out things that need fixing or doing later, which stops confusion and makes teamwork easier. But it is crucial to find the right number of comments, so the code does not get too messy and stays easy to read. 
+It is super important to comment on code so everyone can understand it. Comments explain what the code is supposed to do and why it is written that way, which makes it easier for developers to work with. They also help to clarify complicated parts and act as a kind of instruction manual for now and later. Plus, comments can point out things that need fixing or doing later, which stops confusion and makes teamwork easier. But it is crucial to find the right number of comments, so the code does not get too messy and stays easy to read. 
 
 ```js
 /**
@@ -81,9 +81,9 @@ function Book(title, author) { … }
 
 4. ### Avoid Global Variables 
 
-* * When writing JavaScript code, it is best to avoid using global variables as they can cause naming conflicts, use up more memory, and make the code harder to maintain. Instead, focus on encapsulation and modularisation to keep things tidy. [3] 
+When writing JavaScript code, it is best to avoid using global variables as they can cause naming conflicts, use up more memory, and make the code harder to maintain. Instead, focus on encapsulation and modularisation to keep things tidy. [3] 
 
-* * You can use module systems like CommonJS or ES modules to organise your code into reusable and maintainable modules, which will help prevent cluttering the global namespace and make your code easier to manage. So, keep those global variables to a minimum and embrace encapsulation and modularisation for cleaner and more efficient JavaScript code. 
+You can use module systems like CommonJS or ES modules to organise your code into reusable and maintainable modules, which will help prevent cluttering the global namespace and make your code easier to manage. So, keep those global variables to a minimum and embrace encapsulation and modularisation for cleaner and more efficient JavaScript code. 
 
 ```js
 // CommonJS module
@@ -99,9 +99,9 @@ console.log(subtract(7, 2)); // Output: 5
 
 5. ### Use Error Handling 
 
-* * It is super important to handle errors properly when writing JavaScript code. If you do it right, you can stop your app from crashing, make things better for users, and make it easier to find and fix bugs. Here is what you should do:  
+It is super important to handle errors properly when writing JavaScript code. If you do it right, you can stop your app from crashing, make things better for users, and make it easier to find and fix bugs. Here is what you should do:  
 
-* * Use try-catch blocks to catch and deal with exceptions. Put code that might cause errors inside try blocks and then handle those errors in catch blocks. [3]
+Use try-catch blocks to catch and deal with exceptions. Put code that might cause errors inside try blocks and then handle those errors in catch blocks. [3]
 
 ```js
 try {
@@ -114,7 +114,7 @@ try {
 }
 ```
 
-* * Also, make sure you have good error logging in place. This means using logging libraries or setting up your error logging system to keep track of and understand any errors that happen in your app. 
+Also, make sure you have good error logging in place. This means using logging libraries or setting up your error logging system to keep track of and understand any errors that happen in your app. 
 
 ```js
 function logError(error) {
@@ -130,9 +130,9 @@ try {
 
 6. ### Efficient Data Structures and Algorithms 
 
-* * While it is true that choosing the right data structures and algorithms can impact the performance of JavaScript code, it is important to consider that prioritizing efficiency can sometimes lead to overly complex and difficult-to-maintain code. In some cases, the trade-off between performance and readability may not be worth it, especially in smaller-scale projects or when working in a team environment where code clarity is crucial. Here are some practical uses to consider: [3] 
+While it is true that choosing the right data structures and algorithms can impact the performance of JavaScript code, it is important to consider that prioritizing efficiency can sometimes lead to overly complex and difficult-to-maintain code. In some cases, the trade-off between performance and readability may not be worth it, especially in smaller-scale projects or when working in a team environment where code clarity is crucial. Here are some practical uses to consider: [3] 
 
-* * Make sure to use the right data structures for your code needs, like arrays for indexed access or stacks for LIFO operations. Also, use objects or maps for key-value pair lookups and sets for unique values.
+Make sure to use the right data structures for your code needs, like arrays for indexed access or stacks for LIFO operations. Also, use objects or maps for key-value pair lookups and sets for unique values.
 
 ```js
 // Good: Using an array for indexed access
@@ -145,7 +145,7 @@ userMap.set('John', { age: 30, email: 'john@example.com' });
 const john = userMap.get('John');
 ```
 
-* * It is important to have efficient algorithms for common tasks, such as searching, sorting, and data manipulation. For example, use binary search for sorted arrays, quicksort, or merge sort for sorting, and optimize data manipulation to minimize unnecessary iterations. It is all about using the right tools for the job and making sure everything runs smoothly. Just keep in mind the specific requirements and choose the best options accordingly. 
+It is important to have efficient algorithms for common tasks, such as searching, sorting, and data manipulation. For example, use binary search for sorted arrays, quicksort, or merge sort for sorting, and optimize data manipulation to minimize unnecessary iterations. It is all about using the right tools for the job and making sure everything runs smoothly. Just keep in mind the specific requirements and choose the best options accordingly. 
 
 ```js
 // Good: Using binary search for efficient searching
@@ -168,9 +168,10 @@ while (start <= end) {
 
 7. ### Optimise Loops 
 
-* * In JavaScript, loops are commonly used to go through arrays, objects, and other data structures. But if you are not careful, looping can slow things down, especially with big sets of data. To make loops work better, try these tips: [4] 
+In JavaScript, loops are commonly used to go through arrays, objects, and other data structures. But if you are not careful, looping can slow things down, especially with big sets of data. To make loops work better, try these tips: [4] 
 
-* * Use a for loop instead of a for…in loop for arrays. The for loop is faster and skips inherited properties.   
+Use a for loop instead of a for…in loop for arrays. The for loop is faster and skips inherited properties.   
+
 ```js
 // Good
 const numbers = [1, 2, 3, 4, 5];
@@ -184,7 +185,8 @@ for (const index in numbers) {
 }
 ```
  
-* * Cache the array length before the loop to avoid constantly checking the length property. 
+Cache the array length before the loop to avoid constantly checking the length property. 
+
 ```js
 // Good
 const numbers = [1, 2, 3, 4, 5];
@@ -200,7 +202,7 @@ for (let i = 0; i < numbers.length; i++) {
 }
 ```
   
-* * Think about using array iteration methods like forEach, map, and filter for clearer, shorter code. So, if you want your loops to work better, try these tricks. 
+Think about using array iteration methods like forEach, map, and filter for clearer, shorter code. So, if you want your loops to work better, try these tricks. 
 
 ```js
 const numbers = [1, 2, 3, 4, 5];
@@ -215,6 +217,7 @@ for (let i = 0; i < numbers.length; i++) {
   // Do something with number
 }
 ``` 
+
 ## References 
 
 [1] “Write better code by following these JavaScript best practices,” Dawson Codes, May 18, 2023. https://www.dawsoncodes.com/posts/10/write-better-code-by-following-these-javascript-best-practices 
