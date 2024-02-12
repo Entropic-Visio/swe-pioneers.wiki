@@ -158,8 +158,11 @@ External CSS files should be implemented to keep code well organized and maintai
 
 [1]M. MDN, “What Is CSS?,” MDN Web Docs, Feb. 12, 2024. https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/What_is_CSS
 ‌
+
 [2]“What Makes For a Semantic Class Name?,” CSS-Tricks, Aug. 04, 2011. https://css-tricks.com/semantic-class-names/ (accessed Feb. 12, 2024).
 
+
 [3]R. Dodson, “CSS Semantics: Best Practices,” Rob Dodson, Jun. 09, 2012. https://robdodson.me/posts/css-semantics/#:~:text=Perhaps%20an%20easier%20way%20to (accessed Feb. 12, 2024).
+
 
 [4]R. Jebin, “What are the best practices for naming CSS classes and IDs in front-end development?,” www.linkedin.com, Nov. 18, 2023. https://www.linkedin.com/advice/0/what-best-practices-naming-css-classes-ids-front-end-ecv7e (accessed Feb. 12, 2024).
