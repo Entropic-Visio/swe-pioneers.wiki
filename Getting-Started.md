@@ -82,10 +82,14 @@ Notice that we are using Nodemon. Nodemon functionality is to reload the code wh
 [nodemon] watching path(s): *.*
 [nodemon] watching extensions: js,mjs,cjs,json
 [nodemon] starting `node src/index.js`
-app listening on http://localhost:8080
+app listening on http://localhost:5000
 ```
-Please click on ```http://localhost:8080``` to see the website which is currently being ran.
+Please click on ```http://localhost:5000``` to see the website which is currently being ran.
 
-### Running Progams using Docker
+### Running Programs using Docker
+1. First go to the directory where you have cloned the repository. 
+2. Open up the terminal in the directory
+3. Enter the command: 
+```bash docker-compose up```
 
 
