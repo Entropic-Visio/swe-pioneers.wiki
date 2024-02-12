@@ -34,10 +34,6 @@ By leveraging the insights and strategies provided in this guide, developers can
 // Poorly named variables:
 let a = 'John';
 let fn = () => console.log('Hello');
-
-// Descriptive variable names:
-let firstName = 'John';
-let sayHello = () => console.log('Hello');
 '''
 
 
