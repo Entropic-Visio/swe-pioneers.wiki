@@ -2,11 +2,10 @@
 CSS or Cascading Style Sheets is a language which helps us specify the presentation and design of a documents which are typically written in markup languages such as HTML.
 CSS can be used for very basic document styling, some examples of things you can do in CSS are changing the colour and size of headings, links and texts. CSS can also be used for animation and effects.[1]
 
-CSS is typically a rule based language.[1]
+CSS is typically a rule based language. You define rules by specifying groups of styles that should be applied to particular elements or groups of elements on your web-page.[1]
 
-## CSS Structure and Semantics
-For the structure and semantics of our CSS files we will be using BEM. 
-BEM stands for Block, Element and Modifier.
+## What is BEM?
+BEM stands for **B**lock, **E**lement, **M**odifier. The philosophies behind BEM is to increase the speed of development and ease the teamwork for developers by arranging CSS classes into independent modules. An example of BEM is ```header__form--search```. [1]
 
 ### Block
 A block is a standalone component or module which has a meaningful function. 
@@ -15,21 +14,8 @@ In BEM block names are written in lowercase and are separated with hyphens(-).
 
 **Examples** 
 ```css
-.header {
-     /* Style for Button Block */
-}
-
-.button {
-     /* Style for Button Block */
-}
-
-.title {
-     /* Style for Button Block */
-}
-
-.menu {
-     /* Style for Button Block */
-}
+.header { /* Styles for header block */ }
+.menu { /* Styles for menu block */ }
 ```
 
 ### Element
@@ -38,21 +24,8 @@ Elements are denoted by two underscores(__) following the block name, which is f
 
 **Example**
 ```css
-.header__logo {
-     /* Style for Button Block */
-}
-
-.button__link {
-     /* Style for Button Block */
-}
-
-.title__link {
-     /* Style for Button Block */
-}
-
-.menu__item {
-     /* Style for Button Block */
-}
+.header__logo { /* Styles for header's logo element */ }
+.menu__item { /* Styles for menu items within the menu block */ }
 ```
 
 
@@ -62,24 +35,13 @@ Modifiers allow the variation of blocks or elements without the need of duplicat
 
 **Example**
 ```css
-.header--highlighted {
-     /* Style for Button Block */
-}
-
-.button--disabled {
-     /* Style for Button Block */
-}
-
-.title--large {
-     /* Style for Button Block */
-}
-
-.menu--centered {
-     /* Style for Button Block */
-}
+.header--highlighted { /* Styles for highlighted header block */ }
+.menu__item--active { /* Styles for active menu items */ }
 ```
 
 ## Examples of BEM, Good Practices and Bad Practices
+Here are some more examples, to give you a better understanding of what to do and what to avoid.
+If you ever feel like your stuck on understanding BEM please skim through this and apply it in your work.
 
 ### Good Practice
 
@@ -120,31 +82,17 @@ Modifiers allow the variation of blocks or elements without the need of duplicat
 
     div.menu--menuOption__black {   }
 ```
-
-# Semantics And Structure
-
-Semantics and Structure refer to making our CSS easy to read and understand through meaningful use of html elements and presenting them in an easy to understand manner
-
-We going to use a Modular Approach where we break the styles into small modules based on functionality making it easier to manage and navigate
+## Semantics and Structure
+As a collaborative project we must maintain semantic class names and a structured approach to all our CSS documents. This is completely vital for readability and maintainability of this repository. 
 
 ### Class and ID Naming
-
-When come to naming your classes and ID we want to choose names that prioritize purpose instead of the look of said class or how it will carry out its purpose, **Avoiding Presentational Naming**
-
- ****
+It is vital that you prioritize purpose over aesthetics when naming classes and IDs, this is to ensure that there is clarity and maintainability. Therefore we can produce self documenting CSS code which requires less documentation.
 
 **Example**
 
 ```css
-.featuredContent {
-    flex-basis: 70%;
-}
-
-.featuredArticle {
-    border: 1px solid #ddd;
-    padding: 10px;
-    margin-bottom: 20px;
-}
+.featuredContent { /* Styles for featured content */ }
+.featuredArticle { /* Styles for featured articles */ }
 ```
 
 ### Order of Styles
