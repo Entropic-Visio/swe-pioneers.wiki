@@ -5,7 +5,7 @@ For the structure and semantics of our CSS files we will be using BEM.
 BEM stands for Block, Element and Modifier.
 
 ### Block
-A block is a standalone component or module which has meaningful function. 
+A block is a standalone component or module which has a meaningful function. 
 Blocks tend to be larger sections of web-pages, and typically used for headers, navigation-menus, sidebar or footers. 
 In BEM block names are written in lowercase and are separated with hyphens(-).
 
