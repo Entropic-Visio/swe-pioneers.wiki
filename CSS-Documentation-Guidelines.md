@@ -1,14 +1,24 @@
-# CSS Documentation
-
 CSS is not a programming language nor a markup language . CSS is a style sheet language. CSS is used for styling Html elements
 
-# Naming Conventions
+## CSS Structure and Semantics
+For the structure and semantics of our CSS files we will be using BEM. 
+BEM stands for Block, Element and Modifier.
 
-For naming conventions we are going to use BEM which stands for Block Element Modifier 
+### Block
+A block is a standalone component or module which has meaningful function. 
+Blocks tend to be larger sections of web-pages, and typically used for headers, navigation-menus, sidebar or footers. 
+In BEM block names are written in lowercase and are separated with hyphens(-).
 
-## Block
+**Examples** 
+```css
+.header {
+      /* Style For Header Block */
+}
 
-An entity that is meaningful on its own 
+.button {
+     /* Style for Button Block */
+}
+```
 
 **Example**
 
