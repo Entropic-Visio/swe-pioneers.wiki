@@ -96,10 +96,10 @@ The output should display:
 ```
  ✔ Container front_end  Created                                                                                                                                                                                                                                            0.0s 
 Attaching to front_end
-front_end  | 
+front_end  |
 front_end  | > swe-pioneers@1.0.0 start
 front_end  | > node src/index.js
-front_end  | 
+front_end  |
 front_end  | app listening on http://localhost:5000
 ```
 
