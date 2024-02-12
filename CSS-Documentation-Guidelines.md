@@ -12,20 +12,21 @@ In BEM block names are written in lowercase and are separated with hyphens(-).
 **Examples** 
 ```css
 .header {
-      /* Style For Header Block */
+     /* Style for Button Block */
 }
 
 .button {
      /* Style for Button Block */
 }
+
+.title {
+     /* Style for Button Block */
+}
+
+.menu {
+     /* Style for Button Block */
+}
 ```
-
-**Example**
-
-<aside>
-💡 **`header`**, **`container`**, **`menu`**, **`checkbox`**, **`input`**
-
-</aside>
 
 ## Element
 
