@@ -28,9 +28,17 @@ By leveraging the insights and strategies provided in this guide, developers can
 
 1. ### Adopting a consistent coding style 
 
-* * Adopting a consistent style is important as it contributes to better collaboration, easier maintenance, and improved code quality, resulting in more efficient and error-resistant development processes. [1] 
-  
+* * Adopting a consistent style is important as it contributes to better collaboration, easier maintenance, and improved code quality, resulting in more efficient and error-resistant development processes. [1]
 
+'''js
+// Poorly named variables:
+let a = 'John';
+let fn = () => console.log('Hello');
+
+// Descriptive variable names:
+let firstName = 'John';
+let sayHello = () => console.log('Hello');
+'''
 2. ### Naming Variables and Functions 
 
 * * Making appropriate variable declarations is one of the core JavaScript best practices. It is advisable to use let and const rather than var because let supports block scoping, which restricts the variables' scope to the closest enclosing block, and const guarantees that a variable will not be reassigned. Also, the standard is to use camel-case for variables and functions (like myVariableName), and Pascal case for classes (like MyClassName). [2] 
@@ -55,7 +63,7 @@ By leveraging the insights and strategies provided in this guide, developers can
 
 * * It is super important to handle errors properly when writing JavaScript code. If you do it right, you can stop your app from crashing, make things better for users, and make it easier to find and fix bugs. Here is what you should do:  
 
-* * Use try-catch blocks to catch and deal with exceptions. Put code that might cause errors inside try blocks and then handle those errors in catch blocks. [3] 
+* * Use try-catch blocks to catch and deal with exceptions. Put code that might cause errors inside try blocks and then handle those errors in catch blocks. [3]
 
 * * Also, make sure you have good error logging in place. This means using logging libraries or setting up your error logging system to keep track of and understand any errors that happen in your app. 
 
