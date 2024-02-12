@@ -39,6 +39,8 @@ let fn = () => console.log('Hello');
 let firstName = 'John';
 let sayHello = () => console.log('Hello');
 '''
+
+
 2. ### Naming Variables and Functions 
 
 * * Making appropriate variable declarations is one of the core JavaScript best practices. It is advisable to use let and const rather than var because let supports block scoping, which restricts the variables' scope to the closest enclosing block, and const guarantees that a variable will not be reassigned. Also, the standard is to use camel-case for variables and functions (like myVariableName), and Pascal case for classes (like MyClassName). [2] 
