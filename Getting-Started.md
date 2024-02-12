@@ -102,5 +102,6 @@ front_end  | > node src/index.js
 front_end  |
 front_end  | app listening on http://localhost:5000
 ```
+4. To view the website just click on http://localhost:5000
 
 
