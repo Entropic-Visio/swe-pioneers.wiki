@@ -1,4 +1,8 @@
-CSS is not a programming language nor a markup language . CSS is a style sheet language. CSS is used for styling Html elements
+## What is CSS?
+CSS or Cascading Style Sheets is a language which helps us specify the presentation and design of a documents which are typically written in markup languages such as HTML.
+CSS can be used for very basic document styling, some examples of things you can do in CSS are changing the colour and size of headings, links and texts. CSS can also be used for animation and effects.[1]
+
+CSS is typically a rule based language.[1]
 
 ## CSS Structure and Semantics
 For the structure and semantics of our CSS files we will be using BEM. 
@@ -28,29 +32,56 @@ In BEM block names are written in lowercase and are separated with hyphens(-).
 }
 ```
 
-## Element
-
-A part of  block that doesn't have a meaning on its own but gains meaning when ties to another block
+### Element
+An element by itself does not have a meaning, and only becomes meaningful when it is within the context of a block. A element should be tied to a block.
+Elements are denoted by two underscores(__) following the block name, which is followed by the element name.
 
 **Example**
+```css
+.header__logo {
+     /* Style for Button Block */
+}
 
-<aside>
-💡 **`menu item`**, **`list item`**, **`checkboxCaption`**, **`header title`**
+.button__link {
+     /* Style for Button Block */
+}
 
-</aside>
+.title__link {
+     /* Style for Button Block */
+}
+
+.menu__item {
+     /* Style for Button Block */
+}
+```
+
 
 ## Modifier
-
-Changes the behavior or appearance of a block or element
+Modifiers are typically flags which modify or change the appearance or behaviour of a given block or element. Modifiers are prefixed with two hyphens (--), they are usually added to a block or element. 
+Modifiers allow the variation of blocks or elements without the need of duplicating CSS code.
 
 **Example**
+```css
+.header--highlighted {
+     /* Style for Button Block */
+}
 
-<aside>
-💡 **`disabled`**, **`highlighted`**, **`checked`**, **`fixed`**, **`size big`**, **`colorYellow`**
+.button--disabled {
+     /* Style for Button Block */
+}
 
-</aside>
+.title--large {
+     /* Style for Button Block */
+}
 
-## Good Example
+.menu--centered {
+     /* Style for Button Block */
+}
+```
+
+## Examples of BEM, Good Practices and Bad Practices
+
+### Good Practice
 
 ```css
 /* Block */
@@ -71,7 +102,7 @@ Changes the behavior or appearance of a block or element
 .menu--black .menu__menuoption {   }
 ```
 
-## Bad Example
+### Bad Practice
 
 ```css
 
@@ -180,6 +211,11 @@ TODO!!!: PASTE IMAGE
 ```
 
 # References
+
+[1] What is CSS? (no date) MDN Web Docs. Available at: https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/What_is_CSS.
+
+‌
+
 
 What Makes For a Semantic Class Name ? [https://css-tricks.com/semantic-class-names/](https://css-tricks.com/semantic-class-names/)
 
