@@ -6,7 +6,7 @@ BEM stands for Block, Element and Modifier.
 
 ### Block
 A block is a standalone component or module which has a meaningful function. 
-Blocks tend to be larger sections of web-pages, and typically used for headers, navigation-menus, sidebar or footers. 
+Blocks tend to be larger sections of web-pages, and typically used for headers, navigation-menus, sidebar, footers and many other components of websites. 
 In BEM block names are written in lowercase and are separated with hyphens(-).
 
 **Examples** 
