@@ -28,7 +28,7 @@ By leveraging the insights and strategies provided in this guide, developers can
 
 ### 1. Adopting a consistent coding style 
 
-* * Adopting a consistent style is important as it contributes to better collaboration, easier maintenance, and improved code quality, resulting in more efficient and error-resistant development processes. [1]
+Adopting a consistent style is important as it contributes to better collaboration, easier maintenance, and improved code quality, resulting in more efficient and error-resistant development processes. [1]
 
 ```js
 // Poorly named variables:
@@ -41,7 +41,8 @@ let sayHello = () => console.log('Hello');
 ```
 
 
-2. ### Naming Variables and Functions 
+
+### 2. Naming Variables and Functions 
 
 Making appropriate variable declarations is one of the core JavaScript best practices. It is advisable to use let and const rather than var because let supports block scoping, which restricts the variables' scope to the closest enclosing block, and const guarantees that a variable will not be reassigned. Also, the standard is to use camel-case for variables and functions (like myVariableName), and Pascal case for classes (like MyClassName). [2] 
 
@@ -65,7 +66,7 @@ const isFull = cart.size > MAX_CART_SIZE
 ```
 
 
-3. ### Commenting the Code 
+### 3. Commenting the Code 
 
 It is super important to comment on code so everyone can understand it. Comments explain what the code is supposed to do and why it is written that way, which makes it easier for developers to work with. They also help to clarify complicated parts and act as a kind of instruction manual for now and later. Plus, comments can point out things that need fixing or doing later, which stops confusion and makes teamwork easier. But it is crucial to find the right number of comments, so the code does not get too messy and stays easy to read. 
 
@@ -79,7 +80,7 @@ It is super important to comment on code so everyone can understand it. Comments
 function Book(title, author) { … }
 ```
 
-4. ### Avoid Global Variables 
+### 4. Avoid Global Variables 
 
 When writing JavaScript code, it is best to avoid using global variables as they can cause naming conflicts, use up more memory, and make the code harder to maintain. Instead, focus on encapsulation and modularisation to keep things tidy. [3] 
 
@@ -97,7 +98,7 @@ console.log(add(5, 3)); // Output: 8
 console.log(subtract(7, 2)); // Output: 5
 ```  
 
-5. ### Use Error Handling 
+### 5. Use Error Handling 
 
 It is super important to handle errors properly when writing JavaScript code. If you do it right, you can stop your app from crashing, make things better for users, and make it easier to find and fix bugs. Here is what you should do:  
 
@@ -128,7 +129,7 @@ try {
 }
 ```
 
-6. ### Efficient Data Structures and Algorithms 
+### 6. Efficient Data Structures and Algorithms 
 
 While it is true that choosing the right data structures and algorithms can impact the performance of JavaScript code, it is important to consider that prioritizing efficiency can sometimes lead to overly complex and difficult-to-maintain code. In some cases, the trade-off between performance and readability may not be worth it, especially in smaller-scale projects or when working in a team environment where code clarity is crucial. Here are some practical uses to consider: [3] 
 
@@ -166,7 +167,7 @@ while (start <= end) {
 }
 ```
 
-7. ### Optimise Loops 
+### 7. Optimise Loops 
 
 In JavaScript, loops are commonly used to go through arrays, objects, and other data structures. But if you are not careful, looping can slow things down, especially with big sets of data. To make loops work better, try these tips: [4] 
 
