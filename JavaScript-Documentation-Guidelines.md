@@ -26,7 +26,7 @@ By leveraging the insights and strategies provided in this guide, developers can
 ## Best Practices for JavaScript
 
 
-1. ### Adopting a consistent coding style 
+### 1. Adopting a consistent coding style 
 
 * * Adopting a consistent style is important as it contributes to better collaboration, easier maintenance, and improved code quality, resulting in more efficient and error-resistant development processes. [1]
 
