@@ -83,10 +83,10 @@ If you ever feel like your stuck on understanding BEM please skim through this a
     div.menu--menuOption__black {   }
 ```
 ## Semantics and Structure
-As a collaborative project we must maintain semantic class names and a structured approach to all our CSS documents. This is completely vital for readability and maintainability of this repository. 
+As a collaborative project we must maintain semantic class names and a structured approach to all our CSS documents. This is completely vital for readability and maintainability of this repository.[2]
 
 ### Class and ID Naming
-It is vital that you prioritize purpose over aesthetics when naming classes and IDs, this is to ensure that there is clarity and maintainability. Therefore we can produce self documenting CSS code which requires less documentation.
+It is vital that you prioritize purpose over aesthetics when naming classes and IDs, this is to ensure that there is clarity and maintainability. Therefore we can produce self documenting CSS code which requires less documentation.[2]
 
 **Example**
 
@@ -97,11 +97,7 @@ It is vital that you prioritize purpose over aesthetics when naming classes and 
 
 ### Order of Styles
 
-Arrange your CSS styles in a logical manner , this is usually mirroring the flow of the html document. Makes it easier to read overall. selectors follow the same rules e.g. applying styles to a child element you should use similar styles for elements related to that child 
-
-Group Styles based on the components or modules they are styling making a clear separations and makes it easier to find and update styles
-
-Differentiate Styles by structural styles(layout and positioning) and skins styles (colors and fonts) this makes it easier to not affect the layout
+Arrange your CSS styles strategically and logically mirroring the flow and structure of the HTML file. Group styles based on components/modules and differentiate between structural(layout and positioning) and skin(colours and fonts) styles.
 
 **Example**
 
@@ -136,21 +132,21 @@ nav { /* links to the nav in html file */
 
 ### Responsive Design
 
-All types of technology is out than can view a webpage and so we want to adapt our layout and styling of the webpage based of the screen size or device 
+All types of technology is out than can view a webpage and so we want to adapt our layout and styling of the webpage based of the screen size or device. 
 
-**Commenting**
+Ensure that CSS practice conform to all devices and can be adjusted to different layouts and screen sizes and devices to ensure optimal user experience across various platforms and mediums.
+ 
+### Commenting
 
-use comments to explain the purpose of sections or specific styles
+Ensure that you are using self-documenting code for example descriptive block names, element names and modifiers, and ensure you are clearly explaining the purpose of your code enhancing code readability, understanding and maintainability.
 
-# Storage and Implementation of CSS files
+## Storage and Implementation of CSS files
 
 ### Implementation of CSS files
 
-We will be implementing CSS file Externally where we will have a separate file stored in the same place where we store our html 
+External CSS files should be implemented to keep code well organized and maintainable. 
 
 **Example**
-
-TODO!!!: PASTE IMAGE
 
 ```html
 <head>
@@ -158,15 +154,12 @@ TODO!!!: PASTE IMAGE
 </head>
 ```
 
-# References
+## References
 
-[1] What is CSS? (no date) MDN Web Docs. Available at: https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/What_is_CSS.
-
+[1]M. MDN, “What Is CSS?,” MDN Web Docs, Feb. 12, 2024. https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/What_is_CSS
 ‌
+[2]“What Makes For a Semantic Class Name?,” CSS-Tricks, Aug. 04, 2011. https://css-tricks.com/semantic-class-names/ (accessed Feb. 12, 2024).
 
+[3]R. Dodson, “CSS Semantics: Best Practices,” Rob Dodson, Jun. 09, 2012. https://robdodson.me/posts/css-semantics/#:~:text=Perhaps%20an%20easier%20way%20to (accessed Feb. 12, 2024).
 
-What Makes For a Semantic Class Name ? [https://css-tricks.com/semantic-class-names/](https://css-tricks.com/semantic-class-names/)
-
-CSS Semantics : Best Practices [https://robdodson.me/posts/css-semantics/#:~:text=Perhaps an easier way to,float%2C border%2C background etc.&text=Name your elements based on,not what they look like](https://robdodson.me/posts/css-semantics/#:~:text=Perhaps%20an%20easier%20way%20to,float%2C%20border%2C%20background%20etc.&text=Name%20your%20elements%20based%20on,not%20what%20they%20look%20like).
-
-What are the best practices for naming CSS classes and IDs in front-end Development [https://www.linkedin.com/advice/0/what-best-practices-naming-css-classes-ids-front-end-ecv7e](https://www.linkedin.com/advice/0/what-best-practices-naming-css-classes-ids-front-end-ecv7e)
+[4]R. Jebin, “What are the best practices for naming CSS classes and IDs in front-end development?,” www.linkedin.com, Nov. 18, 2023. https://www.linkedin.com/advice/0/what-best-practices-naming-css-classes-ids-front-end-ecv7e (accessed Feb. 12, 2024).
