@@ -160,7 +160,7 @@ We will be implementing CSS file Externally where we will have a separate file s
 
 **Example**
 
-![Untitled](CSS%20Documentation%20847b22d00e66434cb3468e5ddb108b54/Untitled.png)
+TODO!!!: PASTE IMAGE
 
 ```css
 <head>
