@@ -30,7 +30,7 @@ By leveraging the insights and strategies provided in this guide, developers can
 
 * * Adopting a consistent style is important as it contributes to better collaboration, easier maintenance, and improved code quality, resulting in more efficient and error-resistant development processes. [1]
 
-'''js
+'''JavaScript
 // Poorly named variables:
 let a = 'John';
 let fn = () => console.log('Hello');
