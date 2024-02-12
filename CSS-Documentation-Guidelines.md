@@ -162,7 +162,7 @@ We will be implementing CSS file Externally where we will have a separate file s
 
 TODO!!!: PASTE IMAGE
 
-```css
+```html
 <head>
 <link rel="stylesheet" href="styles/example.css">
 </head>
