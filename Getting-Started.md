@@ -70,7 +70,7 @@ After installing everything which is required, please visit the repositories cod
 2. Go to the directory which you wish to clone the repository on to.
 3. Enter this into git: ```git clone https://github.com/Entropic-Visio/SWE-Pioneers.git```
 4. After installing the repository locally please run this command in the bash terminal ```npm install```. This command will install node.js dependencies so you can work on the modules on your local device.
-5. Please run the following command in the directory where the 'SWE-Pioneers is located' please be inside 'SWE-Pioneers' and run the command ```npm run dev``` to run the project. 
+5. Ensure that you are located in the SWE-Pioneers directory and run the following command ```npm run dev``` to run the project. 
 Notice that we are using Nodemon. Nodemon functionality is to reload the code when you have made changes and saved them, this allows for a rapid development and removes a big time waste which is re-running the code.
 6. After running the program you should see this as an output, this shows that you have successfully ran the code.
 ```bash
