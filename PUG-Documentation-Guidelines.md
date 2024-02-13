@@ -33,7 +33,7 @@ Furthermore, attention should be paid to the naming conventions and should be ke
 ## Tag Abbreviations and Attributes
 It's imperative to take advantage of the abbreviated forms of tags to make the code far cleaner.
 
-```
+```jade
 div
   p  This is a division.
 ```
