@@ -11,7 +11,7 @@ PUG is now ready for use.
 
 * **File Creation:** Utilising PUG in your HTML code is as simple as changing the extension on the file to **.pug**. From there, utilising its syntax is rather simple.
 
-```pug
+```jade 
 html
   head
     title My Pug Page
