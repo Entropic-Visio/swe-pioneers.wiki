@@ -47,20 +47,18 @@ If you ever feel like your stuck on understanding BEM please skim through this a
 
 ```css
 /* Block */
-    .menu{   } 
+.menu{   } 
 
 /* Block__Element */
-    .menu__menuOption {   } /* We -- to seperate the element from the block
+.menu__menuOption {   } /* We -- to seperate the element from the block
 
 /* Block--Modifier*/
-    .menu--black {   }  /* We __ to seperate the modifer from the block
+.menu--black {   }  /* We __ to seperate the modifer from the block
 
 /* Block__Element--Modifier */
-    
-	.menu__menuOption--black {   }
+.menu__menuOption--black {   }
 
 /* Block Level Modifier */
-
 .menu--black .menu__menuoption {   }
 ```
 
@@ -69,19 +67,18 @@ If you ever feel like your stuck on understanding BEM please skim through this a
 ```css
 
 /* Block--Element */
-
-    .menu .menu--menuOption {   } /* We -- to seperate the element from the block */
-		div.menu--menuOption {  }
+.menu .menu--menuOption {   } /* We -- to seperate the element from the block */
+div.menu--menuOption {  }
 
 /* Block__Modifier*/
 
-    .menu__black {  }  /* We __ to seperate the modifer from the block */
-		div.menu__black {  }
+.menu__black {  }  /* We __ to seperate the modifer from the block */
+div.menu__black {  }
 
 /* Block--Element__Modifier */
-
-    div.menu--menuOption__black {   }
+div.menu--menuOption__black {   }
 ```
+
 ## Semantics and Structure
 As a collaborative project we must maintain semantic class names and a structured approach to all our CSS documents. This is completely vital for readability and maintainability of this repository.[2]
 
