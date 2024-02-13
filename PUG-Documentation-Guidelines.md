@@ -2,9 +2,11 @@
 This documentation should prove to be an accurate and detailed guide on the usage of PUG, how it enhances HTML code and the standards to be expected when writing HTML; the latter being documented so that this can be approached at any point in a developer's journey, no matter their background in HTML. Some points that should preface the main bulk of this documentation include:
 
 * **Installation:** To start accessing the PUG syntax, you need to install it using npm (Node Package Manager)
+
 ```cmd
 $ npm install pug
 ```
+
 PUG is now ready for use.
 
 * **File Creation:** Utilising PUG in your HTML code is as simple as changing the extension on the file to **.pug**. From there, utilising its syntax is rather simple.
