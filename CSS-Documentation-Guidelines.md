@@ -111,6 +111,7 @@ Arrange your CSS styles strategically and logically mirroring the flow and struc
             <li><a href="#">Contact</a></li>
         </ul>
     </nav>
+</body>
 ```
 
 ```css
