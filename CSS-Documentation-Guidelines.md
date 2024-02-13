@@ -148,7 +148,7 @@ External CSS files should be implemented to keep code well organized and maintai
 
 ```html
 <head>
-<link rel="stylesheet" href="styles/example.css">
+    <link rel="stylesheet" href="styles/example.css">
 </head>
 ```
 
