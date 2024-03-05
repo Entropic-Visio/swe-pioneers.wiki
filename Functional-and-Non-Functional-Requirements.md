@@ -1,5 +1,3 @@
-#  Functional and Non-Functional Requirements
-
 ## Functional Requirements
 ### 1. Population Reports:
 Role: The feature crafts clear reports that outline how dense populations are in various locales—like continents, regions, and nations. It reveals the share of these groups living in urban or rural zones.
