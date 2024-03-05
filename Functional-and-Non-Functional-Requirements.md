@@ -96,3 +96,6 @@ country
  - The total population of the continent/region/country living in cities (including a %)
  - The total population of the continent/region/country not living in cities (including a %)
 
+## Project Non-Functional Requirements
+- Being able to add new info(dataset) to the database
+- Applying security measures(login credentials - have a username or password)
