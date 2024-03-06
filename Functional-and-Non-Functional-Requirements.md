@@ -65,36 +65,36 @@ country
 - The population of a district
 - The population of a city
 - Number of people who speak the following languages from greatest to smallest
- - Chinese
- - English
- - Hindi
- - Spanish
- - Arabic
+  - Chinese
+  - English
+  - Hindi
+  - Spanish
+  - Arabic
 
 - Country Report
- - Code
- - Name
- - Continent
- - Region
- - Population
- - Capital
+  - Code
+  - Name
+  - Continent
+  - Region
+  - Population
+  - Capital
 
 - City Report
- - Name
- - Country
- - District
- - Population
+  - Name
+  - Country
+  - District
+  - Population
 
 - Capital City Report 
- - Name
- - Country
- - Population
+  - Name
+  - Country
+  - Population
 
 - Population Report 
- - The name of the continent/region/country
- - The total population of the continent/region/country
- - The total population of the continent/region/country living in cities (including a %)
- - The total population of the continent/region/country not living in cities (including a %)
+  - The name of the continent/region/country
+  - The total population of the continent/region/country
+  - The total population of the continent/region/country living in cities (including a %)
+  - The total population of the continent/region/country not living in cities (including a %)
 
 ## Project Non-Functional Requirements
 - Being able to add new info(dataset) to the database
