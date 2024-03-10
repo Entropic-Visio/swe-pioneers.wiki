@@ -99,3 +99,6 @@ country
 ## Project Non-Functional Requirements
 - Being able to add new info(dataset) to the database
 - Applying security measures(login credentials - have a username or password)
+- Fast and responsive design
+- Simple UI for ease of use
+- Up to date data
