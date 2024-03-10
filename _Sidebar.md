@@ -1,5 +1,5 @@
 <p align="center">
-      <img src="https://64.media.tumblr.com/886e389f17d8078cc754a13c32d7dd7c/c24d6eda5edc5970c3/s640x960/f004245ea44752526cc0d750c409bd2edd642f55.gif" alt="Studio Ghibli Cats on a Wall">
+      <img src="https://64.media.tumblr.com/de7b2a91f4d399a81b924a5f3f1b517c/636f4a52d7f3e0f4-bc/s540x810/1e2516e2b6cf07cebecf9a34775c3fc79fc62edf.gifv" alt="Studio Ghibli Cats on a Wall">
 </p>
 
 <p align="center">
