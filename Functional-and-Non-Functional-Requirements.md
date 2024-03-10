@@ -95,12 +95,3 @@ Why It's Important: Maintains the reliability of the system for making informed 
 | FR043          | Simple UI for ease of use | Want | No comments |
 | FR044          | Up to date data | Want | No comments |
 | FR045          | Accessible on all devices | Want | No comments |
-
-
-## Project Non-Functional Requirements
-- Being able to add new info(dataset) to the database
-- Applying security measures(login credentials - have a username or password)
-- Fast and responsive design
-- Simple UI for ease of use
-- Up to date data
-- Accessible on all devices
