@@ -14,7 +14,7 @@ User personas are fictional characters that represent the important qualities an
 * **Risk Mitigation:** Businesses and policymakers can avoid problems by thinking ahead and considering what users might need or struggle with. This helps them fix issues before they become big problems, making customers happier and products more successful. It's all about being proactive instead of just reacting to issues as they come up. By using personas, they can better understand their users and make sure they're meeting their needs. This can prevent dissatisfaction and failures in their products or policies. So, by thinking ahead and being proactive, they can avoid a lot of headaches down the road.
 * **Effective Resource Allocation:** Resources are finite, and effective allocation is essential. They help figure out what users want and what's bothering them the most, so we can focus on the stuff that really matters. Whether it's features, campaigns, or policies, personas help us decide where to put our energy for the biggest impact. It's all about making the most of what we've got. So, yeah, personas are a pretty handy tool for prioritizing and making sure we're using our resources in the best way possible. 
 
-### Policy Maker
+## Policy Maker
 ![Dr  Mizuna Martinez (Pioneers Persona) 1](https://github.com/Entropic-Visio/swe-pioneers/assets/108833542/b4d4139f-a9c5-4773-ab93-4a11e381223c)
 ![Dr  Mizuna Martinez (Pioneers Persona) 2](https://github.com/Entropic-Visio/swe-pioneers/assets/108833542/1465cdcd-5f7e-4fae-870c-7b596b6a3239)
 
