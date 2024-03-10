@@ -89,6 +89,12 @@ Why It's Important: Maintains the reliability of the system for making informed 
 | FR037          | The total population of the continent/region/country | Must | No comments |
 | FR038          | The total population of the continent/region/country living in cities (including a %) | Must | No comments |
 | FR039          | The total population of the continent/region/country not living in cities (including a %) | Must | No comments |
+| FR040          | Being able to add new info(dataset) to the database | Want | No comments |
+| FR041          | Applying security measures(login credentials - have a username or password) | Want | No comments |
+| FR042          | Fast and responsive design | Want | No comments |
+| FR043          | Simple UI for ease of use | Want | No comments |
+| FR044          | Up to date data | Want | No comments |
+| FR045          | Accessible on all devices | Want | No comments |
 
 
 ## Project Non-Functional Requirements
