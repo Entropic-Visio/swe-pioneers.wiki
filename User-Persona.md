@@ -14,10 +14,10 @@ User personas are fictional characters that represent the important qualities an
 * **Risk Mitigation:** Businesses and policymakers can avoid problems by thinking ahead and considering what users might need or struggle with. This helps them fix issues before they become big problems, making customers happier and products more successful. It's all about being proactive instead of just reacting to issues as they come up. By using personas, they can better understand their users and make sure they're meeting their needs. This can prevent dissatisfaction and failures in their products or policies. So, by thinking ahead and being proactive, they can avoid a lot of headaches down the road.
 * **Effective Resource Allocation:** Resources are finite, and effective allocation is essential. They help figure out what users want and what's bothering them the most, so we can focus on the stuff that really matters. Whether it's features, campaigns, or policies, personas help us decide where to put our energy for the biggest impact. It's all about making the most of what we've got. So, yeah, personas are a pretty handy tool for prioritizing and making sure we're using our resources in the best way possible. 
 
-1. Policy Maker
-    * **Background:** Dr. Martinez, 45, who has a Ph.D. in Public Policy, has 15 years of experience in government service and is a key figure in developing social welfare policies. She is committed to evidence-based decision-making.
-    * **Daily Work:** Dr. Martinez spends her time looking at data and trends, working with research teams, and going to international conferences to stay updated on global issues.
-    * **Challenges:** Access to real-time and comprehensive population data is limited, making it difficult for her to make accurate predictions and design policies that cater to society's changing dynamics. The lack of detailed information on specific demographics and regional variations is a significant challenge. This makes it tough for her to plan effectively.
+### Policy Maker
+![Dr  Mizuna Martinez (Pioneers Persona) 1](https://github.com/Entropic-Visio/swe-pioneers/assets/108833542/b4d4139f-a9c5-4773-ab93-4a11e381223c)
+![Dr  Mizuna Martinez (Pioneers Persona) 2](https://github.com/Entropic-Visio/swe-pioneers/assets/108833542/1465cdcd-5f7e-4fae-870c-7b596b6a3239)
+
 2. Market Research Analyst
     * **Background:** Alex, 30, holds a Master's degree in Marketing Analytics and has been working as a Market Research Analyst for a leading market research firm for the past seven years. He is skilled in data analysis and interpretation.
     * **Daily Work:** Alex is responsible for conducting market surveys, analyzing consumer behaviour, and identifying market trends. He works closely with product development teams to provide valuable insights that help clients make strategic decisions.
