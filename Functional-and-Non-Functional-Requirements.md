@@ -30,31 +30,66 @@ Why It's Important: Maintains the reliability of the system for making informed 
 
 ## Functional Requirements
 
-| Requirement ID | Requirement Statement | Must/Want | Comments |
-| --- | --- | --- | --- |
-| FR001 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
-| FR002 | All the countries in a continent organised by largest population to smallest. | Must | No Comments |
-| FR003 | All the countries in a region organised by largest population to smallest. | Must | No Comments |
-| FR004 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
-| FR005 | The top ``N`` populated countries in the world where ``N`` is provided by the user. | Must | No Comments |
-| FR006 | The top ``N`` populated countries in a continent where ``N`` is provided by the user | Must | No Comments |
-| FR007 | The top ``N`` populated countries in a region where ``N`` is provided by the user. | Must | No Comments |
-| FR008 | All the cities in the world organised by largest population to smallest. | Must | No Comments |
-| FR009 | All the cities in a continent organised by largest population to smallest. | Must | No Comments |
-| FR010 | All the cities in a region organised by largest population to smallest. | Must | No Comments |
-| FR011 | All the cities in a country organised by largest population to smallest. | Must | No Comments |
-| FR012 | All the cities in a district organised by largest population to smallest. | Must | No Comments |
-| FR013 | The top ``N`` populated cities in the world where ``N`` is provided by the user. | Must | No Comments |
-| FR014 | The top ``N`` populated cities in a continent where ``N`` is provided by the user. | Must | No Comments |
-| FR015 | The top ``N`` populated cities in a region where ``N`` is provided by the user. | Must | No Comments |
-| FR016 | The top ``N`` populated cities in a country where ``N`` is provided by the user. | Must | No Comments |
-| FR018 | The top ``N`` populated cities in a district where ``N`` is provided by the user. | Must | No Comments |
-| FR019 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
-| FR020 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
-| FR019 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
-| FR020 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
-| FR019 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
-| FR020 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
+| Requirement ID | Requirement | Must/Want | Comments |
+|----------------|-------------|-----------|----------|
+| FR001          | All the countries in the world organised by largest population to smallest | Must | No comments |
+| FR002          | All the countries in a continent organised by largest population to smallest. | Must | No comments |
+| FR003          | All the countries in a region organised by largest population to smallest. | Must | No comments |
+| FR004          | The top ``N`` populated countries in the world where ``N`` is provided by the user. | Must | No comments |
+| FR005          | The top ``N`` populated countries in a continent where ``N`` is provided by the user. | Must | No comments |
+| FR006          | The top ``N`` populated countries in a region where ``N`` is provided by the user. | Must | No comments |
+| FR007          | All the cities in the world organised by largest population to smallest. | Must | No comments |
+| FR008          | All the cities in a continent organised by largest population to smallest. | Must | No comments |
+| FR009          | All the cities in a region organised by largest population to smallest. | Must | No comments |
+| FR010          | All the cities in a country organised by largest population to smallest. | Must | No comments |
+| FR011          | All the cities in a district organised by largest population to smallest. | Must | No comments |
+| FR012          | The top ``N`` populated cities in the world where ``N`` is provided by the user. | Must | No comments |
+| FR013          | The top ``N`` populated cities in a continent where ``N`` is provided by the user. | Must | No comments |
+| FR014          | The top ``N`` populated cities in a region where ``N`` is provided by the user. | Must | No comments |
+| FR015          | The top ``N`` populated cities in a country where ``N`` is provided by the user. | Must | No comments |
+| FR016          | The top ``N`` populated cities in a district where ``N`` is provided by the user. | Must | No comments |
+| FR017          | All the capital cities in the world organised by largest population to smallest. | Must | No comments |
+| FR018          | All the capital cities in a continent organised by largest population to smallest. | Must | No comments |
+| FR019          | All the capital cities in a region organised by largest to smallest. | Must | No comments |
+| FR020          | The top N populated capital cities in the world where N is provided by the user. | Must | No comments |
+| FR021          | The top N populated capital cities in a continent where N is provided by the user. | Must | No comments |
+| FR022          | The top N populated capital cities in a region where N is provided by the user. | Must | No comments |
+| FR023          | The population of people, people living in cities, and people not living in cities in each continent. | Must | No comments |
+| FR024          | The population of people, people living in cities, and people not living in cities in each region. | Must | No comments |
+| FR025          | The population of people, people living in cities, and people not living in cities in each country. | Must | No comments |
+| FR026          | The population of the world. | Must | No comments |
+| FR027          | The population of a continent. | Must | No comments |
+| FR028          | The population of a region. | Must | No comments |
+| FR029          | The population of a country. | Must | No comments |
+| FR030          | The population of a district. | Must | No comments |
+| FR031          | The population of a city. | Must | No comments |
+| FR032          | Number of people who speak the following languages from greatest to smallest | Must | No comments |
+|                | - Chinese | Must | No comments |
+|                | - English | Must | No comments |
+|                | - Hindi | Must | No comments |
+|                | - Spanish | Must | No comments |
+|                | - Arabic | Must | No comments |
+| FR033          | Country Report | Must | No comments |
+|                | - Code | Must | No comments |
+|                | - Name | Must | No comments |
+|                | - Continent | Must | No comments |
+|                | - Region | Must | No comments |
+|                | - Population | Must | No comments |
+|                | - Capital | Must | No comments |
+| FR034          | City Report | Must | No comments |
+|                | - Name | Must | No comments |
+|                | - Country | Must | No comments |
+|                | - District | Must | No comments |
+|                | - Population | Must | No comments |
+| FR035          | Population Report | Must | No comments |
+|                | - Name | Must | No comments |
+|                | - Country | Must | No comments |
+|                | - Population | Must | No comments |
+| FR036          | The name of the continent/region/country | Must | No comments |
+| FR037          | The total population of the continent/region/country | Must | No comments |
+| FR038          | The total population of the continent/region/country living in cities (including a %) | Must | No comments |
+| FR039          | The total population of the continent/region/country not living in cities (including a %) | Must | No comments |
+
 
 ## Project Non-Functional Requirements
 - Being able to add new info(dataset) to the database
