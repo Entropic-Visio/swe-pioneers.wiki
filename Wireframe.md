@@ -1,0 +1,2 @@
+In this project we will be using wireframe to have a concept of how our website should look like once its all completed. Think of this like a blueprint for what our end-goal should be. We are currently using figma to show our wireframe. This is our current [Wireframe (Figma)](https://www.figma.com/file/HBNFHPS34zJxaxyLXbfNQj/Pioneers?type=design&node-id=0%3A1&mode=design&t=neIETjAqy9KIh0Ov-1
+)
