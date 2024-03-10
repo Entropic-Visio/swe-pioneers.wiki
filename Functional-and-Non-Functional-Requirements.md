@@ -36,19 +36,23 @@ Why It's Important: Maintains the reliability of the system for making informed 
 | FR002 | All the countries in a continent organised by largest population to smallest. | Must | No Comments |
 | FR003 | All the countries in a region organised by largest population to smallest. | Must | No Comments |
 | FR004 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
-| FR005 | The top ``N`` populated countries in the world where N is provided by the user. | Must | No Comments |
-| FR006 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
-| FR007 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
-| FR008 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
-| FR009 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
-| FR010 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
-| FR011 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
-| FR012 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
-| FR013 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
-| FR014 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
-| FR015 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
-| FR016 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
-| FR018 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
+| FR005 | The top ``N`` populated countries in the world where ``N`` is provided by the user. | Must | No Comments |
+| FR006 | The top ``N`` populated countries in a continent where ``N`` is provided by the user | Must | No Comments |
+| FR007 | The top ``N`` populated countries in a region where ``N`` is provided by the user. | Must | No Comments |
+| FR008 | All the cities in the world organised by largest population to smallest. | Must | No Comments |
+| FR009 | All the cities in a continent organised by largest population to smallest. | Must | No Comments |
+| FR010 | All the cities in a region organised by largest population to smallest. | Must | No Comments |
+| FR011 | All the cities in a country organised by largest population to smallest. | Must | No Comments |
+| FR012 | All the cities in a district organised by largest population to smallest. | Must | No Comments |
+| FR013 | The top ``N`` populated cities in the world where ``N`` is provided by the user. | Must | No Comments |
+| FR014 | The top ``N`` populated cities in a continent where ``N`` is provided by the user. | Must | No Comments |
+| FR015 | The top ``N`` populated cities in a region where ``N`` is provided by the user. | Must | No Comments |
+| FR016 | The top ``N`` populated cities in a country where ``N`` is provided by the user. | Must | No Comments |
+| FR018 | The top ``N`` populated cities in a district where ``N`` is provided by the user. | Must | No Comments |
+| FR019 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
+| FR020 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
+| FR019 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
+| FR020 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
 | FR019 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
 | FR020 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
 
