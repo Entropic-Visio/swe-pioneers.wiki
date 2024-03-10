@@ -96,3 +96,4 @@ All functional requirements for the website is listed below, whenever creating i
 | FR043          | Simple UI for ease of use | Want | No comments |
 | FR044          | Up to date data | Want | No comments |
 | FR045          | Accessible on all devices | Want | No comments |
+| FR046          | Interacting with the database directly on the website | Want | No comments |
