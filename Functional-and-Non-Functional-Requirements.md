@@ -102,3 +102,4 @@ country
 - Fast and responsive design
 - Simple UI for ease of use
 - Up to date data
+- Accessible on all devices
