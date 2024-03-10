@@ -34,6 +34,8 @@ Why It's Important: Maintains the reliability of the system for making informed 
 | FR001 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
 | FR001 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
 | FR001 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
+| FR001 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
+| FR001 | All the countries in the world organised by largest population to smallest. | Must | No Comments |
 ## Project Non-Functional Requirements
 - Being able to add new info(dataset) to the database
 - Applying security measures(login credentials - have a username or password)
