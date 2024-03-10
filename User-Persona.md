@@ -19,6 +19,11 @@ User personas are fictional characters that represent the important qualities an
 ![Dr  Mizuna Martinez (Pioneers Persona) 1](https://github.com/Entropic-Visio/swe-pioneers/assets/108833542/b4d4139f-a9c5-4773-ab93-4a11e381223c)
 ![Dr  Mizuna Martinez (Pioneers Persona) 2](https://github.com/Entropic-Visio/swe-pioneers/assets/108833542/1465cdcd-5f7e-4fae-870c-7b596b6a3239)
 
+### Data Analyst
+![Emily Smith (Pioneers Persona) 1](https://github.com/Entropic-Visio/swe-pioneers/assets/108833542/a8f3a526-c3a1-4b7c-8844-37e81b4b5366)
+![Emily Smith (Pioneers Persona) 2](https://github.com/Entropic-Visio/swe-pioneers/assets/108833542/1ae8af41-6371-45d9-9f5b-6fb01a3928a6)
+
+
 2. Market Research Analyst
     * **Background:** Alex, 30, holds a Master's degree in Marketing Analytics and has been working as a Market Research Analyst for a leading market research firm for the past seven years. He is skilled in data analysis and interpretation.
     * **Daily Work:** Alex is responsible for conducting market surveys, analyzing consumer behaviour, and identifying market trends. He works closely with product development teams to provide valuable insights that help clients make strategic decisions.
