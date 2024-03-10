@@ -1,4 +1,4 @@
-In this project we will be using wireframe to have a concept of how our website should look like once its all completed. Think of this like a blueprint for what our end-goal should be. We are currently using figma to show our wireframe. This is our current
+In this project we will be using wireframe to have a concept of how our website should look like once its all completed. Think of this like a blueprint for what our end-goal should be. We are currently using figma to show our wireframe.
 ![Database - City](https://github.com/Entropic-Visio/swe-pioneers/assets/108833542/3202ac18-cafc-43ce-bab8-ed6bbad46593)
 ![Database - Continent](https://github.com/Entropic-Visio/swe-pioneers/assets/108833542/366cffc2-9a5b-429b-a788-09c27101d6df)
 ![Database - Country](https://github.com/Entropic-Visio/swe-pioneers/assets/108833542/a070e7e5-023d-471c-bdc0-8ce993e68b99)
