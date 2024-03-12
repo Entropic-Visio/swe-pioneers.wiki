@@ -22,13 +22,3 @@ User personas are fictional characters that represent the important qualities an
 ### Data Analyst
 ![Emily Smith (Pioneers Persona) 1](https://github.com/Entropic-Visio/swe-pioneers/assets/108833542/a8f3a526-c3a1-4b7c-8844-37e81b4b5366)
 ![Emily Smith (Pioneers Persona) 2](https://github.com/Entropic-Visio/swe-pioneers/assets/108833542/1ae8af41-6371-45d9-9f5b-6fb01a3928a6)
-
-
-2. Market Research Analyst
-    * **Background:** Alex, 30, holds a Master's degree in Marketing Analytics and has been working as a Market Research Analyst for a leading market research firm for the past seven years. He is skilled in data analysis and interpretation.
-    * **Daily Work:** Alex is responsible for conducting market surveys, analyzing consumer behaviour, and identifying market trends. He works closely with product development teams to provide valuable insights that help clients make strategic decisions.
-    * **Challenges:** Incomplete demographic data leads to gaps in market segmentation, making it difficult to provide accurate insights to clients. The lack of real-time population statistics affects the precision of forecasts, impacting the reliability of market trend predictions.
-3. Urban Planner
-    * **Background:** Maya, 35, has a background in Urban Planning and Architecture, holding a Master's degree from a top university. She has been actively involved in sustainable urban development projects for the past eight years.
-    * **Daily Work:** Maya designs city spaces, deals with population growth, and promotes sustainable practices. She works with community leaders and environmental experts to make it happen.
-    * **Challenges:** Maya is having a tough time planning for future urbanization because they don't have enough current data on population density and demographics. This makes it hard for them to predict what kind of infrastructure they'll need as the population changes. Without this info, it's a real challenge for Maya to plan effectively for the future. 
