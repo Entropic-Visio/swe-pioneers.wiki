@@ -15,3 +15,8 @@ Since the user is the focus of the project and its success, we can apply user st
 ![image](https://github.com/Entropic-Visio/swe-pioneers/assets/149273715/c58f1311-c5de-4659-8ff5-d2a15a41f227)
 
 This ensures that our work stays focused on the user's needs while being plausible with the resources and requirements for the project.
+
+# Functional Requirements & User Stories
+
+We further expand on this by transforming our functional requirements into user stories which are also posted as issues:
+
