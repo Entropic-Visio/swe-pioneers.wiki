@@ -1,6 +1,6 @@
 Testing plays a pivotal role in software development for several reasons:
 
--Detecting Defects: Testing helps identify defects, bugs, or errors in software before it is deployed to production. By uncovering issues early in the 
+* **Detecting Defects** : Testing helps identify defects, bugs, or errors in software before it is deployed to production. By uncovering issues early in the 
 development process, testing reduces the likelihood of encountering costly or critical problems later on.
 
 -Ensuring Quality: Through various testing techniques such as unit testing, integration testing, system testing, and acceptance testing, developers can 
