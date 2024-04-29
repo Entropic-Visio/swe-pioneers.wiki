@@ -30,5 +30,6 @@ Makoto Shinkai (2019) - Weathering with You
 - [Wireframe](Wireframe)
 - [Class Diagram](Class-Diagram)
 - [Use Case Diagram](Use-Case-Diagram)
+- [Group Report](Group-Report)
 
 ### Process Documentation
